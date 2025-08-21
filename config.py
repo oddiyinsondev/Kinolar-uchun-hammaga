@@ -1,3 +1,3 @@
-BOT_TOKEN = "7941601502:AAHESJifRTXsOgverCisWVI9pOM0bOndPiQ"
-admin_id = [7072212883, 5026130291]
+BOT_TOKEN = "##########"
+admin_id = ["admin id"]
 
